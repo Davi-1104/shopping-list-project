@@ -2,6 +2,8 @@
 
 A shopping list web application built with **Vanilla JavaScript (ES6+)**, **HTML5**, and **CSS3**—without frameworks, bundlers, or build tools—to practice direct **DOM manipulation**, **event delegation**, UI state synchronization, and **LocalStorage** persistence.
 
+**[Live Demo on Netlify](https://shopping-list-project-yiw8.netlify.app/)**
+
 ## Features
 
 - **Add & Validate Items:** Add new items from the form with empty-input validation and duplicate detection against stored items.
